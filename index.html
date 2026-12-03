@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="theme-color" content="#F2B632">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Saffron Table – Restaurant</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,800&family=Newsreader:ital,wght@0,400;0,500;1,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="bar" id="top">
+  <a class="logo" href="#top">Saffron Table</a>
+  <nav aria-label="Main">
+    <a href="#top">Home</a>
+    <a href="#owner">Owner</a>
+    <a href="#menu">Menu</a>
+    <a href="#visit">Find us</a>
+  </nav>
+</header>
+
+<main>
+  <div class="hero">
+    <div>
+      <h1>Cooked slow.<br>Served warm.</h1>
+      <p>A neighbourhood kitchen serving regional recipes with fresh spices, ground in-house every morning.</p>
+      <div class="btns">
+        <a class="btn" href="#menu">View the menu</a>
+        <a class="btn alt" href="#visit">Get directions</a>
+      </div>
+    </div>
+    <div class="plate" role="img" aria-label="A plate of colourful dishes"></div>
+  </div>
+
+  <section id="about">
+    <div class="wrap two">
+      <div>
+        <h2>Welcome to Saffron Table</h2>
+        <p class="lead">We started with one stove and a handwritten recipe notebook. Today the kitchen still works the same way: small batches, local vegetables and a pot that never boils too fast. Come hungry, stay for the tea.</p>
+      </div>
+      <ul class="facts">
+        <li><b>Spices ground daily</b>Whole spices are toasted and ground each morning.</li>
+        <li><b>Local produce</b>Vegetables and greens come from nearby farms.</li>
+        <li><b>Vegetarian friendly</b>Over half the menu is vegetarian, with vegan dishes marked.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="owner" id="owner">
+    <div class="wrap two">
+      <div class="portrait" role="img" aria-label="Portrait placeholder for the owner">AR</div>
+      <div>
+        <h2>Meet the owner</h2>
+        <blockquote>“I wanted a place where everyone eats like family, and nobody leaves without a second helping.”</blockquote>
+        <div class="name">Anita Rao</div>
+        <div class="role">Owner and head chef</div>
+        <p class="lead">Anita grew up cooking beside her grandmother and spent fifteen years in restaurant kitchens before opening Saffron Table. She still tastes every pot before service and greets guests at the door.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap two">
+      <div class="map" role="img" aria-label="Map showing the restaurant location"><span class="pin"></span></div>
+      <div>
+        <h2>Find us</h2>
+        <address class="addr">Saffron Table<br>12 Market Street, Old Town</address>
+        <table>
+          <tr><td>Mon – Thu</td><td>12:00 – 22:00</td></tr>
+          <tr><td>Fri – Sat</td><td>12:00 – 23:30</td></tr>
+          <tr><td>Sunday</td><td>11:00 – 21:00</td></tr>
+        </table>
+        <div class="btns">
+          <a class="btn dark" href="https://www.google.com/maps/dir/?api=1&destination=Saffron+Table+12+Market+Street" target="_blank" rel="noopener">Get directions</a>
+          <a class="btn alt" href="tel:+10000000000" style="color:var(--text);border-color:var(--text)">Call us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>© 2026 Saffron Table</span>
+  <span>hello@saffrontable.example</span>
+</footer>
+
+<!-- Menu opens as its own page when the Menu button is tapped -->
+<section class="menu-page" id="menu" aria-label="Menu">
+  <div class="wrap">
+    <a class="back" href="#top">← Back to home</a>
+    <h2>Menu</h2>
+    <p class="lead">Prices include tax. Tell your server about any allergies.</p>
+    <div class="tabs">
+      <input type="radio" name="tab" id="t1" checked aria-label="Starters">
+      <input type="radio" name="tab" id="t2" aria-label="Mains">
+      <input type="radio" name="tab" id="t3" aria-label="Desserts">
+      <input type="radio" name="tab" id="t4" aria-label="Drinks">
+      <div class="tab-labels">
+        <label for="t1">Starters</label>
+        <label for="t2">Mains</label>
+        <label for="t3">Desserts</label>
+        <label for="t4">Drinks</label>
+      </div>
+      <div class="panel p1">
+        <article class="card">
+          <div class="photo" style="--c:#E9A23B;--img:url(images/corn-fritters.jpg)"><span class="emoji" aria-hidden="true">🌽</span></div>
+          <div class="info"><div class="row"><h3>Corn fritters</h3><span class="price">$7</span></div><p>Sweet corn kernels folded into a light gram-flour batter with green chili, then fried until crisp. Served with a cooling mint chutney.</p><div class="tags"><span class="tag vegan">Vegan</span><span class="tag">Mild</span></div></div>
+        </article>
+        <article class="card">
+          <div class="photo" style="--c:#7A4B8C;--img:url(images/smoked-eggplant-dip.jpg)"><span class="emoji" aria-hidden="true">🍆</span></div>
+          <div class="info"><div class="row"><h3>Smoked eggplant dip</h3><span class="price">$8</span></div><p>Eggplant roasted directly over the flame until smoky, mashed with garlic and olive oil. Best scooped up with warm flatbread.</p><div class="tags"><span class="tag">Mild</span></div></div>
+        </article>
+        <article class="card">
+          <div class="photo" style="--c:#D2552B;--img:url(images/chicken-tikka-skewers.jpg)"><span class="emoji" aria-hidden="true">🍢</span></div>
+          <div class="info"><div class="row"><h3>Chicken tikka skewers</h3><span class="price">$11</span></div><p>Chicken marinated overnight in yogurt and spices, then grilled over charcoal until lightly charred outside and juicy inside.</p><div class="tags"><span class="tag spice">Medium</span></div></div>
+        </article>
+        <article class="card">
+          <div class="photo" style="--c:#C8321F;--img:url(images/tomato-and-tamarind-soup.jpg)"><span class="emoji" aria-hidden="true">🍅</span></div>
+          <div class="info"><div class="row"><h3>Tomato &amp; tamarind soup</h3><span class="price">$6</span></div><p>A thin, tangy soup simmered slowly with black pepper and curry leaf. A bright way to start any meal.</p><div class="tags"><span class="tag vegan">Vegan</span><span class="tag">Mild</span></div></div>
+        </article>
+        <article class="card">
+          <div class="photo" style="--c:#C98B2E;--img:url(images/vegetable-samosa.jpg)"><span class="emoji" aria-hidden="true">🥟</span></div>
+          <div class="info"><div class="row"><h3>Vegetable samosa</h3><span class="price">$6</span></div><p>Hand-rolled pastry filled with spiced potato and green peas, fried to a golden crunch. Comes with tamarind chutney.</p><div class="tags"><span class="tag vegan">Vegan</span><span class="tag spice">Medium</span></div></div>
+        </article>
+        <article class="card">
+          <div class="photo" style="--c:#E07B39;--img:url(images/paneer-tikka.jpg)"><span class="emoji" aria-hidden="true">🧀</span></div>
+          <div class="info"><div class="row"><h3>Paneer tikka</h3><span class="price">$10</span></div><p>Cubes of soft cottage cheese charred with peppers and onion after a yogurt and ajwain marinade.</p><div class="tags"><span class="tag spice">Medium</span></div></div>
+        </article>
+        <article class="card">
+          <div class="photo" style="--c:#4E8FA8;--img:url(images/fish-pakora.jpg)"><span class="emoji" aria-hidden="true">🐟</span></div>
+          <div class="info"><div class="row"><h3>Fish pakora</h3><span class="price">$11</span></div><p>Boneless fish in a crisp gram-flour coating, finished with lemon and a dusting of chaat masala.</p><div class="tags"><span class="tag spice">Medium</span></div></div>
+        </article>
+        <article class="card">
+          <div class="photo" style="--c:#B8A04A;--img:url(images/dahi-puri.jpg)"><span class="emoji" aria-hidden="true">🥣</span></div>
+          <div class="info"><div class="row"><h3>Dahi puri</h3><span class="price">$7</span></div><p>Crisp hollow shells filled with potato, yogurt, tamarind and sev. Eat them in one bite, straight away.</p><div class="tags"><span class="tag">Mild</span></div></div>
+        </article>
+      </div>
+      <div class="panel p2">
+        <article class="card">
+          <div class="photo" style="--c:#9A3B22;--img:url(images/slow-cooked-lamb-curry.jpg)"><span class="emoji" aria-hidden="true">🍖</span></div>
+          <div class="info"><div class="row"><h3>Slow-cooked lamb curry</h3><span class="price">$18</span></div><p>Bone-in lamb cooked for hours in a deep onion masala until it falls off the bone. Served with steamed rice.</p><div class="tags"><span class="tag spice">Hot</span></div></div>
+        </article>
+        <article class="card">
+          <div class="photo" style="--c:#E58A2B;--img:url(images/butter-paneer.jpg)"><span class="emoji" aria-hidden="true">🍛</span></div>
+          <div class="info"><div class="row"><h3>Butter paneer</h3><span class="price">$15</span></div><p>Soft cheese in a rich, creamy tomato gravy finished with butter and fenugreek. A favourite with kids.</p><div class="tags"><span class="tag">Mild</span></div></div>
+        </article>
+        <article class="card">
+          <div class="photo" style="--c:#3F8F7A;--img:url(images/coconut-fish-stew.jpg)"><span class="emoji" aria-hidden="true">🐠</span></div>
+          <div class="info"><div class="row"><h3>Coconut fish stew</h3><span class="price">$17</span></div><p>The catch of the day simmered in coconut milk with kokum and curry leaf, in the style of the coast.</p><div class="tags"><span class="tag spice">Medium</span></div></div>
+        </article>
+        <article class="card">
+          <div class="photo" style="--c:#6E9B3B;--img:url(images/lentil-and-spinach-dal.jpg)"><span class="emoji" aria-hidden="true">🥬</span></div>
+          <div class="info"><div class="row"><h3>Lentil &amp; spinach dal</h3><span class="price">$12</span></div><p>Yellow lentils cooked with fresh spinach and finished with a sizzling garlic tempering. Served with jeera rice.</p><div class="tags"><span class="tag vegan">Vegan</span><span class="tag">Mild</span></div></div>
+        </article>
+        <article class="card">
+          <div class="photo" style="--c:#D9A32E;--img:url(images/chicken-biryani.jpg)"><span class="emoji" aria-hidden="true">🍚</span></div>
+          <div class="info"><div class="row"><h3>Chicken biryani</h3><span class="price">$16</span></div><p>Long-grain basmati layered with marinated chicken, fried onion and saffron, then sealed and steamed in its own pot.</p><div class="tags"><span class="tag spice">Medium</span></div></div>
+        </article>
+        <article class="card">
+          <div class="photo" style="--c:#B5651D;--img:url(images/chana-masala.jpg)"><span class="emoji" aria-hidden="true">🫘</span></div>
+          <div class="info"><div class="row"><h3>Chana masala</h3><span class="price">$12</span></div><p>Chickpeas simmered in a tangy tomato and ginger gravy. Hearty enough to be a meal on its own.</p><div class="tags"><span class="tag vegan">Vegan</span><span class="tag spice">Medium</span></div></div>
+        </article>
+        <article class="card">
+          <div class="photo" style="--c:#D2552B;--img:url(images/prawn-masala.jpg)"><span class="emoji" aria-hidden="true">🦐</span></div>
+          <div class="info"><div class="row"><h3>Prawn masala</h3><span class="price">$19</span></div><p>Juicy prawns in a coastal sauce of coconut, red chili and tamarind. Ask for extra naan to mop up the gravy.</p><div class="tags"><span class="tag spice">Hot</span></div></div>
+        </article>
+        <article class="card">
+          <div class="photo" style="--c:#E9B44C;--img:url(images/mixed-vegetable-korma.jpg)"><span class="emoji" aria-hidden="true">🥕</span></div>
+          <div class="info"><div class="row"><h3>Mixed vegetable korma</h3><span class="price">$13</span></div><p>Seasonal vegetables in a gentle cashew and cream sauce, lightly scented with cardamom.</p><div class="tags"><span class="tag">Mild</span></div></div>
+        </article>
+        <article class="card">
+          <div class="photo" style="--c:#C9A36A;--img:url(images/garlic-naan.jpg)"><span class="emoji" aria-hidden="true">🫓</span></div>
+          <div class="info"><div class="row"><h3>Garlic naan</h3><span class="price">$3</span></div><p>Soft bread baked in the clay oven and brushed with garlic butter. Arrives at the table still puffed.</p><div class="tags"><span class="tag">Mild</span></div></div>
+        </article>
+        <article class="card">
+          <div class="photo" style="--c:#CDB87A;--img:url(images/jeera-rice.jpg)"><span class="emoji" aria-hidden="true">🍚</span></div>
+          <div class="info"><div class="row"><h3>Jeera rice</h3><span class="price">$4</span></div><p>Basmati rice tossed with toasted cumin seeds. The perfect partner for any curry.</p><div class="tags"><span class="tag vegan">Vegan</span><span class="tag">Mild</span></div></div>
+        </article>
+      </div>
+      <div class="panel p3">
+        <article class="card">
+          <div class="photo" style="--c:#D8B26A;--img:url(images/cardamom-rice-pudding.jpg)"><span class="emoji" aria-hidden="true">🍮</span></div>
+          <div class="info"><div class="row"><h3>Cardamom rice pudding</h3><span class="price">$6</span></div><p>Rice slow-cooked in milk until creamy, lightly sweetened and finished with cardamom and chopped pistachio.</p><div class="tags"></div></div>
+        </article>
+        <article class="card">
+          <div class="photo" style="--c:#A8662B;--img:url(images/jaggery-caramel-flan.jpg)"><span class="emoji" aria-hidden="true">🍯</span></div>
+          <div class="info"><div class="row"><h3>Jaggery caramel flan</h3><span class="price">$7</span></div><p>A baked custard topped with a dark jaggery syrup that tastes of toffee and smoke.</p><div class="tags"></div></div>
+        </article>
+        <article class="card">
+          <div class="photo" style="--c:#F0A92E;--img:url(images/mango-sorbet.jpg)"><span class="emoji" aria-hidden="true">🥭</span></div>
+          <div class="info"><div class="row"><h3>Mango sorbet</h3><span class="price">$5</span></div><p>Made from ripe seasonal mangoes with a squeeze of lime. Light, cold and fully dairy free.</p><div class="tags"><span class="tag vegan">Vegan</span></div></div>
+        </article>
+        <article class="card">
+          <div class="photo" style="--c:#8C5A3C;--img:url(images/masala-chai.jpg)"><span class="emoji" aria-hidden="true">🍵</span></div>
+          <div class="info"><div class="row"><h3>Masala chai</h3><span class="price">$3</span></div><p>Black tea brewed strong with ginger, cardamom and milk. Served in a glass, the traditional way.</p><div class="tags"></div></div>
+        </article>
+        <article class="card">
+          <div class="photo" style="--c:#A5471F;--img:url(images/gulab-jamun.jpg)"><span class="emoji" aria-hidden="true">🍩</span></div>
+          <div class="info"><div class="row"><h3>Gulab jamun</h3><span class="price">$6</span></div><p>Warm milk dumplings soaked in a rose and cardamom syrup. Sweet, soft and best shared.</p><div class="tags"></div></div>
+        </article>
+        <article class="card">
+          <div class="photo" style="--c:#E6C27A;--img:url(images/kulfi.jpg)"><span class="emoji" aria-hidden="true">🍨</span></div>
+          <div class="info"><div class="row"><h3>Kulfi</h3><span class="price">$6</span></div><p>Dense, slow-frozen milk ice cream thick with pistachio. Much creamier than regular ice cream.</p><div class="tags"></div></div>
+        </article>
+        <article class="card">
+          <div class="photo" style="--c:#E07B39;--img:url(images/carrot-halwa.jpg)"><span class="emoji" aria-hidden="true">🥕</span></div>
+          <div class="info"><div class="row"><h3>Carrot halwa</h3><span class="price">$6</span></div><p>Grated carrots cooked down with milk, ghee and nuts into a warm, fragrant pudding.</p><div class="tags"></div></div>
+        </article>
+      </div>
+      <div class="panel p4">
+        <article class="card">
+          <div class="photo" style="--c:#F0A92E;--img:url(images/mango-lassi.jpg)"><span class="emoji" aria-hidden="true">🥭</span></div>
+          <div class="info"><div class="row"><h3>Mango lassi</h3><span class="price">$5</span></div><p>Chilled yogurt blended with ripe mango and a pinch of cardamom. Thick, cool and refreshing.</p><div class="tags"></div></div>
+        </article>
+        <article class="card">
+          <div class="photo" style="--c:#8DB542;--img:url(images/fresh-lime-soda.jpg)"><span class="emoji" aria-hidden="true">🍋</span></div>
+          <div class="info"><div class="row"><h3>Fresh lime soda</h3><span class="price">$4</span></div><p>Fresh lime over crushed ice with soda. Order it sweet, salty or mixed.</p><div class="tags"><span class="tag vegan">Vegan</span></div></div>
+        </article>
+        <article class="card">
+          <div class="photo" style="--c:#6B4430;--img:url(images/filter-coffee.jpg)"><span class="emoji" aria-hidden="true">☕</span></div>
+          <div class="info"><div class="row"><h3>Filter coffee</h3><span class="price">$3</span></div><p>Strong South Indian style coffee mixed with hot, frothy milk and served in a steel tumbler.</p><div class="tags"></div></div>
+        </article>
+        <article class="card">
+          <div class="photo" style="--c:#D9577F;--img:url(images/rose-and-mint-cooler.jpg)"><span class="emoji" aria-hidden="true">🌹</span></div>
+          <div class="info"><div class="row"><h3>Rose &amp; mint cooler</h3><span class="price">$5</span></div><p>Rose syrup, crushed mint and sparkling water over ice. Floral, fresh and not too sweet.</p><div class="tags"><span class="tag vegan">Vegan</span></div></div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
